@@ -1,0 +1,18 @@
+# 1. Clonar el repositorio
+git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
+cd TU_REPOSITORIO
+
+# 2. Instalar dependencias
+npm install
+
+# 3. Agregar plataformas
+npx cap add android    # Para Android
+npx cap add ios        # Para iOS (solo Mac)
+
+# 4. Compilar
+npm run build
+npx cap sync
+
+# 5. Abrir en el IDE
+npx cap open android   # Abre Android Studio
+npx cap open ios       # Abre Xcode (solo Mac)
